@@ -61,6 +61,4 @@ if ($error !== null) {
     <button type="submit">Считать!</button>
 
 </form>
-    <button type="submit">Считать!</button>
-
-</form>
+   
