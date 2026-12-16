@@ -13,8 +13,7 @@ declare(strict_types=1);
     <h1>Цикл for</h1>
 
     <?php
-    for ($i = 1; $i <= 50; $i++) {
-        if ($i % 2 != 0) {
+    for ($i = 1; $i <= 50; $i+=2) {
             echo $i . '<br>';
         }
     }
