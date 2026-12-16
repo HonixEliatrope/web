@@ -68,7 +68,7 @@
 
     <h2>Лабораторная работа №8. Гостевая книга с хранением данных на сервере MySQL</h2>
     <ul>
-        <li><a href="lab8/gbook.php">Гостевая книга MySQL</a></li>
+        <li><a href="lab8/index.php">Гостевая книга MySQL</a></li>
     </ul>
 
 </body>
